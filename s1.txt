@@ -1,2 +1,2 @@
 hi
-hello b1 branch file
+hello this is master file
